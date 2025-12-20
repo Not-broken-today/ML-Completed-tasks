@@ -10,9 +10,9 @@
 ## 📚 Список выполненных работ
 | № | Название                        | Срок сдачи | Статус       | Папка в репоретории                                                                                                             |
 |---|---------------------------------|------------|--------------|---------------------------------------------------------------------------------------------------------------------------------|
-| 1 | Задача классификации            | 24.11.2025 | ✅ Готово    | (Task4)(https://github.com/Not-broken-today/ML-Completed-tasks/blob/main/Task4/Rshtuni_Vladislav_Task3_ML.ipynb)                |
-| 2 | Задача классификации fix        | 22.12.2025 | ✅ Готово    | (Task4-fix)(https://github.com/Not-broken-today/ML-Completed-tasks/blob/main/Task4-fix/Rshtuni_Vladislav_Task4-fix_ML.ipynb)    |
-| 3 | Задача классификации            | 22.12.2025 | ✅ Готово    | (Task7)(https://github.com/Not-broken-today/ML-Completed-tasks/blob/main/Task7/Rshtuni_Vladislav_Last_Task-fix_ML%20copy.ipynb) |
+| 1 | Задача классификации            | 24.11.2025 | ✅ Готово    | [Task4](https://github.com/Not-broken-today/ML-Completed-tasks/blob/main/Task4/Rshtuni_Vladislav_Task3_ML.ipynb)                |
+| 2 | Задача классификации fix        | 22.12.2025 | ✅ Готово    | [Task4-fix](https://github.com/Not-broken-today/ML-Completed-tasks/blob/main/Task4-fix/Rshtuni_Vladislav_Task4-fix_ML.ipynb)    |
+| 3 | Задача классификации            | 22.12.2025 | ✅ Готово    | [Task7](https://github.com/Not-broken-today/ML-Completed-tasks/blob/main/Task7/Rshtuni_Vladislav_Last_Task-fix_ML%20copy.ipynb) |
 
 
 ## 🛠️ Технологический стек
